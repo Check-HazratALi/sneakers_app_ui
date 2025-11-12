@@ -6,6 +6,7 @@ import 'package:flutter/material.dart';
 import 'package:sneakers_app/utils/constants.dart';
 import 'package:sneakers_app/view/bag/bag_screen.dart';
 import 'package:sneakers_app/view/home/home_screen.dart';
+import 'package:sneakers_app/view/profile/profile_screen.dart';
 
 class MainNavigator extends StatefulWidget {
   @override
@@ -19,6 +20,7 @@ class _MainNavigatorState extends State<MainNavigator> {
   List<Widget> _screen = [
     HomeScreen(),
     MyBagScreen(),
+    Profile(),
   ];
 
   void _onPageChanged(int index) {
