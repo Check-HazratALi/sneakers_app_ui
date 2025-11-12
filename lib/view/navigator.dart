@@ -4,6 +4,7 @@ import 'package:custom_navigation_bar/custom_navigation_bar.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:sneakers_app/utils/constants.dart';
+import 'package:sneakers_app/view/bag/bag_screen.dart';
 import 'package:sneakers_app/view/home/home_screen.dart';
 
 class MainNavigator extends StatefulWidget {
@@ -17,6 +18,7 @@ class _MainNavigatorState extends State<MainNavigator> {
   int _selectedIndex = 0;
   List<Widget> _screen = [
     HomeScreen(),
+    MyBagScreen(),
   ];
 
   void _onPageChanged(int index) {
